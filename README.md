@@ -28,3 +28,4 @@ With MinGW-w64: `cd src && sh build.sh`. The result is `build/no_catchup.asi`.
 Based on [Formula GTA](https://github.com/pancakeofwallst/formulagta) by
 pancakeofwallst. GNU GPL, version 3 or later. See `LICENSE` and
 `THIRD_PARTY_NOTICES.md`.
+portwatch-verify-u2cmepeupbkd
